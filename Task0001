@@ -1,0 +1,27 @@
+import java.util.Arrays;
+
+/** Aufgabe 01 – Temperaturen eines Tages notieren */
+public class Task01 {
+	public static void main(String[] args) {
+		int morning = 8;
+		int noon = 15;
+		int evening = 11;
+		int[] neues = makeReadings(morning, noon, evening);
+		System.out.print("{");
+		for (int i = 0; i < neues.length; i++) {
+			System.out.print(neues[i]);
+			if (i < neues.length - 1) {
+				System.out.print(", ");
+
+			} else {
+				System.out.print("}");
+			}
+		} // Rufen Sie Ihre Methode auf und geben Sie das Ergebnis aus.
+	}
+	public static int [] makeReadings(int a, int b, int c) {
+		return new int[] { a,b ,c};
+	}
+
+}
+
+// Schreiben Sie Ihre Methode hier.
